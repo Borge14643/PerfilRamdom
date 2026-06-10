@@ -1,0 +1,28 @@
+body{
+    background-color: #8829f5;
+
+    background-image:
+        url("/img/30_11_25.jpg"),
+        url("/img/descargar.jpg"),
+        url("/img/Humbe.jpg"),
+        url("/img/humbee.jpg");
+
+    
+     background-repeat: no-repeat;
+
+    background-position:
+        right 300px top 30px,
+        right 600px top 200px,
+        right 450px top 450px,
+        right 100px top 300px;
+
+    background-size:
+        95px,
+        95px,
+        100px,
+        100px;
+
+    min-height: 100vh;
+
+}
+
